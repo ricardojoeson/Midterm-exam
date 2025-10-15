@@ -1,0 +1,14 @@
+---
+title: "Civic Problem: Urban Food Deserts"
+author: "Zhouxiang Sun"
+date: "10/15/2025"
+output:
+  html_document:
+    theme: cerulean
+---
+
+Civic Problem: Urban Food Deserts in Chicago
+
+A significant civic problem in Chicago is the prevalence of food deserts—urban areas where residents have limited access to affordable and nutritious food. This issue is particularly concentrated in low-income, predominantly minority neighborhoods on the city's South and West Sides. Access is restricted by the scarcity of full-service supermarkets and grocery stores, forcing residents to rely on convenience stores and fast-food outlets that primarily offer processed, high-calorie, and low-nutrient options.
+
+The implications for these communities are severe and multifaceted. Health-wise, the lack of fresh produce and healthy staples contributes to higher rates of obesity, diabetes, cardiovascular disease, and other diet-related chronic illnesses, creating significant public health disparities. Economically, residents must spend extra time and money traveling to distant grocery stores, a burden that disproportionately affects seniors, individuals with disabilities, and families without reliable transportation. This travel cost can strain already tight household budgets. Furthermore, the absence of grocery stores means fewer local job opportunities and a weaker local economy, as money that could be spent within the community is instead funneled to other areas. This cycle perpetuates economic inequality and disinvestment. Socially, food is central to community and culture, and the lack of access can diminish community cohesion and quality of life. Addressing food deserts is therefore not just a matter of food access but is crucial for improving public health, fostering economic equity, and building resilient communities across Chicago.
